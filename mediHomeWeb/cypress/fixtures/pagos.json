@@ -1,0 +1,41 @@
+{
+  "data": [
+    {
+      "idRegistro": 191,
+      "monto": "36.00",
+      "foto": null,
+      "fechaInicio": "2025-11-20T00:00:00.000Z",
+      "fechaFin": "2025-11-28T00:00:00.000Z",
+      "membresiaId": 196,
+      "formaPagoId": 5,
+      "fechaPago": "2025-11-20T00:00:00.000Z",
+      "numeroRecibo": "998897497687",
+      "cobradorId": "e4389cc2-19d1-4931-994d-efabedbf52a5",
+      "estado": "Aprobado",
+      "formaPago": {
+        "tipoPago": "Efectivo",
+        "idFormaPago": 5
+      },
+      "cobrador": {
+        "idUsuario": "e4389cc2-19d1-4931-994d-efabedbf52a5",
+        "nombre": "Oscar",
+        "apellido": "Daza"
+      },
+      "membresia": {
+        "numeroContrato": "CT-1761841140702",
+        "idMembresia": 196,
+        "membresiaPaciente": [
+          {
+            "pacienteId": 71,
+            "paciente": {
+              "usuario": {
+                "nombre": "chucho",
+                "apellido": "asdas"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
