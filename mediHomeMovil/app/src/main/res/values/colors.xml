@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="FONDO_PREVIMED">#FDF8F8</color>
+    <color name="AzulCielo_Prevemed">#A8DADC</color>
+    <color name="AZUL_GENERAL">#42A5F5</color>
+    <color name="AZUL_BORDES">#003EA8</color>
+    <color name="ROJO_ADVERTENCIA">#FF4D4F</color>
+
+
+        <!-- Colores faltantes -->
+        <color name="Azul_Prevemed">#2196F3</color> <!-- Azul claro -->
+        <color name="starusBar">#1976D2</color> <!-- Azul para barra de estado -->
+        <color name="green">#4CAF50</color> <!-- Verde -->
+        <color name="red">#F44336</color> <!-- Rojo -->
+        <color name="check">#00C853</color> <!-- Verde intenso -->
+        <color name="AzulOscuro_Prevemed">#0D47A1</color> <!-- Azul oscuro -->
+
+
+    <color name="verde_estado">#2ECC71</color> <!-- verde suave -->
+    <color name="rojo_estado">#E74C3C</color>  <!-- rojo elegante -->
+    <color name="amarillo_estado">#FFF176</color>
+
+    <color name="fondo_app">#F5F7FB</color>
+    <color name="negro_texto">#2B2B2B</color>
+    <color name="gris_suave">#E0E0E0</color>
+    <color name="statusBarLiteGray">#000000</color>
+
+
+    <!-- ===============================
+         PALETA OSCURA PREVIMED
+         =============================== -->
+
+    <!-- Fondo principal de la app -->
+    <color name="fondo_app_dark">#0D1520</color>
+
+    <!-- Superficie de tarjetas y pantallas -->
+    <color name="FONDO_PREVIMED_DARK">#111B29</color>
+
+    <!-- Texto blanco suave -->
+    <color name="white_soft">#F5F7FA</color>
+
+
+    <!-- Negro para textos intensos -->
+    <color name="negro_dark">#E6E6E6</color>
+
+
+</resources>
